@@ -1,0 +1,45 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+h1 {
+  color: rgb(39, 4, 164);
+  text-align: center;
+}
+table {
+  text-align: center;
+  margin: auto;
+  border-collapse: collapse;
+  width: 700px;
+  height: 70vh;
+}
+table,
+td {
+  border: 2px solid rgb(11, 11, 10);
+}
+td {
+  padding: 10px;
+}
+input[type="text"],
+input[type="password"],
+input[type="date"],
+select,
+textarea {
+  width: 96%;
+  padding: 6px;
+}
+textarea {
+  height: 110px;
+}
+.buttons {
+  text-align: center;
+}
+input[type="submit"],
+input[type="reset"] {
+  padding: 6px 20px;
+  margin: 5px;
+  font-size: 16px;
+  border: solid black;
+  font-weight: bolder;
+  cursor: pointer;
+}

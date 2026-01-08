@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>sign up here!!!</h1>
+    <form onsubmit="return validateForm()">
+
+        <table>
+            <tr>
+                <td>Enter username:</td>
+                <td><input type="text" required></td>
+            </tr>
+            <tr>
+                <td>Enter password:</td>
+                <td><input type="password" required></td>
+
+            </tr>
+            <tr>
+                <td>confirm password:</td>
+                <td><input type="password" required></td>
+
+            </tr>
+            <tr>
+                <td>select gender:</td>
+                <td>
+                    <input type="radio" name="gender">Male
+                    <input type="radio" name="gender">female
+                </td>
+
+            </tr>
+            <tr>
+                <td>Enter mobile number:</td>
+                <td><input type="number"></td>
+            </tr>
+            <tr>
+                <td>enter DOB:</td>
+                <td><input type="date"></td>
+            </tr>
+            <tr>
+                <td>Enter address;</td>
+                <td><textarea></textarea></td>
+            </tr>
+            <tr>
+                <td>select qualification:</td>
+                <td>
+                    <select>
+                        <option value="select">select..</option>
+                        <option value="b.tech">b.tech</option>
+                        <option value="m.tech">m.tech</option>
+                        <option value="mca">mca</option>
+
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>choose your skills:</td>
+                <td>
+                    <select size="4" multiple>
+                        <option value="java">java</option>
+                        <option value="python">python</option>
+                        <option value="c">c</option>
+                        <option value="c++">c++</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>prefered text:</td>
+                <td>
+                    <input type="checkbox">A shift
+                    <input type="checkbox">B shift
+                    <input type="checkbox">C shift
+
+                </td>
+            </tr>
+            <tr>
+                <td>upload your resume:</td>
+                <td><input type="file"></td>
+            </tr>
+            <tr>
+                <td colspan="2" class="buttons">
+                    <input type="submit" value="register">
+                    <input type="reset" value="reset">
+                </td>
+
+            </tr>
+
+        </table>
+    </form>
+    <script src="sign.js"></script>
+
+</body>
+
+</html>
